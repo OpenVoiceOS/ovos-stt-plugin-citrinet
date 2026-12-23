@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.2a1](https://github.com/OpenVoiceOS/ovos-stt-plugin-citrinet/tree/0.1.2a1) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-stt-plugin-citrinet/compare/0.1.1a12...0.1.2a1)
+
+**Merged pull requests:**
+
+- fix: need torch below 2.16, which has no torch.jit.load [\#49](https://github.com/OpenVoiceOS/ovos-stt-plugin-citrinet/pull/49) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.1a12](https://github.com/OpenVoiceOS/ovos-stt-plugin-citrinet/tree/0.1.1a12) (2026-08-01)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-stt-plugin-citrinet/compare/0.1.1a11...0.1.1a12)
