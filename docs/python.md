@@ -20,7 +20,7 @@ The `config` dictionary takes the keys `lang` and `model`.
 |--------|--------|
 | `CitrinetSTT(config=None)` | Loads one model at creation |
 | `execute(audio, language=None)` | Returns the text of the audio |
-| `load_model(lang)` | Returns the `Model` of a code, and loads the default model if no model is loaded |
+| `load_model(lang)` | Returns the `Model` of a code, and first loads the default model of that code if the plugin has no model for it |
 | `available_languages` | The set of codes that have a default model |
 
 `execute` takes an `AudioData` object from `ovos_plugin_manager.utils.audio`.

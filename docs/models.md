@@ -34,7 +34,8 @@ For example, `es-MX` and `es-ES` both use the `es` model.
 | en | `en` | `neongeckocom/stt_en_citrinet_512_gamma_0_25` |
 | uk | `uk` | `neongeckocom/stt_uk_citrinet_512_gamma_0_25` |
 
-For the word error rate of a model, read its model page.
+For the word error rate of a `neongeckocom` model, read its model page.
+The page of the `es` model links to the NVIDIA model card for benchmark results.
 
 ## When the plugin loads a model
 
