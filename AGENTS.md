@@ -41,7 +41,7 @@ except `conventional-label.yaml`.
 | `license_check.yml` | Licences of the dependencies |
 | `pip_audit.yml` | Known vulnerabilities of the dependencies |
 | `release-preview.yml` | Preview of the next version |
-| `release_workflow.yml` | Alpha release when a pull request merges into `dev` |
+| `release_workflow.yml` | Alpha release when a pull request merges into `dev`, except a pull request that changes only documentation |
 | `publish_stable.yml` | Stable release on a push to `master` |
 | `conventional-label.yaml` | Labels from the conventional title of a pull request |
 
