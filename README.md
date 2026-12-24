@@ -50,7 +50,7 @@ The plugin reads these keys from `stt.ovos-stt-plugin-citrinet`:
 
 | Key | Default | Effect |
 |-----|---------|--------|
-| `lang` | the `lang` of OpenVoiceOS, else `en` | Selects the default model. The plugin uses the part before the first `-`. |
+| `lang` | `lang` of the `stt` section, else the `lang` of OpenVoiceOS, else `en` | Selects the default model. The plugin uses the part before the first `-`. |
 | `model` | none | A local model folder or a Hugging Face repository that replaces the default model. |
 
 Nine languages have a default model: `ca`, `de`, `en`, `es`, `fr`, `it`, `nl`, `pt` and `uk`.
@@ -97,7 +97,7 @@ The end-to-end test transcribes it and expects `time` or `london` in the text.
 
 <img src="img_1.png" alt="Projecte AINA logo" width="64"/>
 
-> [projecte-aina/stt-ca-citrinet-512](https://huggingface.co/projecte-aina/stt-ca-citrinet-512) was funded by the
+> The Catalan model `projecte-aina/stt-ca-citrinet-512` was funded by the
 > Generalitat de Catalunya within the framework
 > of [Projecte AINA](https://politiquesdigitals.gencat.cat/ca/economia/catalonia-ai/aina).
 
